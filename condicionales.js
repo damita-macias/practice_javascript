@@ -14,3 +14,10 @@ let vehicle = "car";
             console.log("unknown vehicle.")
 
  }
+
+ let x = 5;
+ if (x > 1 && x < 10){
+    console.log("x is between 1 and 10");
+ } else {
+    console.log("x is not between 1 and 10")
+ }
