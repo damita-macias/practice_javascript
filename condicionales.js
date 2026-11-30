@@ -1,15 +1,16 @@
 const prompt = require("prompt-sync")();
 
-//app verficador
+let vehicle = "car";
+ switch (vehicle) {
+    case "bike":
+    console.log("Bikes are two-wheelers");
+    break;
+    case "car":
+    console.log("Some cars are 4x4")
+    case "truck":
+        console.log("Trucks can carry heavy loads")
+        break;
+        default:
+            console.log("unknown vehicle.")
 
-const truthyOrFalsy = true
-console.log(Boolean(truthyOrFalsy))
-
-const hasDeveloperJob = true;
-console.log("Timmy is employed as a developer");
-
-const Ama_licris = false;
-if(Ama_licris){
-    console.log("Timmy loves to play World of Warcraft.")
-}
-
+ }
